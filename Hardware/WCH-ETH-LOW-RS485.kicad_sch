@@ -1,13 +1,15 @@
 (kicad_sch
-	(version 20231120)
+	(version 20250114)
 	(generator "eeschema")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(uuid "06a1ff9f-eea7-4bb3-9b67-09f3d6a6407e")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Socket"
 			(pin_names
-				(offset 1.016) hide)
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -81,10 +83,10 @@
 				)
 			)
 			(symbol "Conn_01x02_Socket_1_1"
-				(arc
-					(start 0 -2.032)
-					(mid -0.5058 -2.54)
-					(end 0 -3.048)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -105,10 +107,10 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
-					)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -118,9 +120,9 @@
 					)
 				)
 				(arc
-					(start 0 0.508)
-					(mid -0.5058 0)
-					(end 0 -0.508)
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -166,9 +168,12 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Device:C"
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0.254)
 			)
@@ -241,7 +246,7 @@
 			(symbol "C_0_1"
 				(polyline
 					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
+						(xy -2.032 0.762) (xy 2.032 0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -253,7 +258,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
 					)
 					(stroke
 						(width 0.508)
@@ -302,11 +307,16 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Device:D_TVS"
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 1.016) hide)
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -374,10 +384,10 @@
 			(symbol "D_TVS_0_1"
 				(polyline
 					(pts
-						(xy 1.27 0) (xy -1.27 0)
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
 					)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -398,10 +408,10 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+						(xy 1.27 0) (xy -1.27 0)
 					)
 					(stroke
-						(width 0.254)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -447,9 +457,12 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Device:R"
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
 			)
@@ -568,6 +581,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Interface_UART:MAX3485"
 			(exclude_from_sim no)
@@ -647,67 +661,9 @@
 						(type background)
 					)
 				)
-				(circle
-					(center -0.3048 -3.683)
-					(radius 0.3556)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center -0.0254 1.4986)
-					(radius 0.3556)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -4.064 -5.08) (xy -1.905 -5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(polyline
 					(pts
 						(xy -4.064 2.54) (xy -1.27 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -3.2004) (xy -1.27 -3.4544)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 -5.08) (xy 5.334 -5.08)
 					)
 					(stroke
 						(width 0.254)
@@ -731,31 +687,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 1.27) (xy 0 0) (xy -4.064 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 3.175) (xy 3.81 3.175) (xy 3.81 -5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.905) (xy 2.54 -3.81) (xy 0 -3.81)
+						(xy -4.064 -5.08) (xy -1.905 -5.08)
 					)
 					(stroke
 						(width 0.254)
@@ -791,7 +723,65 @@
 				)
 				(polyline
 					(pts
-						(xy 1.905 1.905) (xy 4.445 1.905) (xy 4.445 2.54) (xy 5.334 2.54)
+						(xy -1.27 -3.2004) (xy -1.27 -3.4544)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -5.08) (xy 5.334 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.3048 -3.683)
+					(radius 0.3556)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center -0.0254 1.4986)
+					(radius 0.3556)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 0) (xy -4.064 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.175) (xy 3.81 3.175) (xy 3.81 -5.08)
 					)
 					(stroke
 						(width 0.254)
@@ -821,6 +811,30 @@
 					)
 					(fill
 						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 1.905) (xy 4.445 1.905) (xy 4.445 2.54) (xy 5.334 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.905) (xy 2.54 -3.81) (xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
@@ -898,6 +912,24 @@
 					)
 				)
 				(pin power_in line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
 					(at 0 -15.24 90)
 					(length 2.54)
 					(name "GND"
@@ -908,24 +940,6 @@
 						)
 					)
 					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 10.16 -5.08 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -951,17 +965,17 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 12.7 270)
+				(pin bidirectional line
+					(at 10.16 -5.08 180)
 					(length 2.54)
-					(name "VCC"
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "8"
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -970,6 +984,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "power:+3.3V"
 			(power)
@@ -1047,7 +1062,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 2.54)
+						(xy 0 2.54) (xy 0.762 1.27)
 					)
 					(stroke
 						(width 0)
@@ -1059,7 +1074,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1073,7 +1088,8 @@
 			(symbol "+3.3V_1_1"
 				(pin power_in line
 					(at 0 0 90)
-					(length 0) hide
+					(length 0)
+					(hide yes)
 					(name "+3.3V"
 						(effects
 							(font
@@ -1090,6 +1106,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "power:GND"
 			(power)
@@ -1169,7 +1186,8 @@
 			(symbol "GND_1_1"
 				(pin power_in line
 					(at 0 0 270)
-					(length 0) hide
+					(length 0)
+					(hide yes)
 					(name "GND"
 						(effects
 							(font
@@ -1186,7 +1204,74 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
+	)
+	(text_box "RS485_00"
+		(exclude_from_sim no)
+		(at 17.78 16.51 0)
+		(size 114.3 5.08)
+		(margins 1.9049 1.9049 1.9049 1.9049)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 255 0 1)
+		)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 2.54 2.54)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "0d7219b6-bca7-49b8-b87d-9a998c36b309")
+	)
+	(text_box "RS485_02\n"
+		(exclude_from_sim no)
+		(at 22.86 107.95 0)
+		(size 114.3 5.08)
+		(margins 1.9049 1.9049 1.9049 1.9049)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 255 0 1)
+		)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 2.54 2.54)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "7addf384-ca9b-4e49-be27-9135007843cd")
+	)
+	(text_box "RS485_01\n"
+		(exclude_from_sim no)
+		(at 149.86 16.51 0)
+		(size 114.3 5.08)
+		(margins 1.9049 1.9049 1.9049 1.9049)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 255 0 1)
+		)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 2.54 2.54)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "d04a5c67-db70-4fa2-b91e-21f43b84f5b7")
 	)
 	(junction
 		(at 185.42 36.83)
@@ -2424,69 +2509,6 @@
 		)
 		(uuid "fff58db1-6941-4a10-a432-6178fc263423")
 	)
-	(text_box "RS485_00"
-		(exclude_from_sim no)
-		(at 17.78 16.51 0)
-		(size 114.3 5.08)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 255 255 0 1)
-		)
-		(effects
-			(font
-				(face "KiCad Font")
-				(size 2.54 2.54)
-				(color 0 0 0 1)
-			)
-		)
-		(uuid "0d7219b6-bca7-49b8-b87d-9a998c36b309")
-	)
-	(text_box "RS485_02\n"
-		(exclude_from_sim no)
-		(at 22.86 107.95 0)
-		(size 114.3 5.08)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 255 255 0 1)
-		)
-		(effects
-			(font
-				(face "KiCad Font")
-				(size 2.54 2.54)
-				(color 0 0 0 1)
-			)
-		)
-		(uuid "7addf384-ca9b-4e49-be27-9135007843cd")
-	)
-	(text_box "RS485_01\n"
-		(exclude_from_sim no)
-		(at 149.86 16.51 0)
-		(size 114.3 5.08)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 255 255 0 1)
-		)
-		(effects
-			(font
-				(face "KiCad Font")
-				(size 2.54 2.54)
-				(color 0 0 0 1)
-			)
-		)
-		(uuid "d04a5c67-db70-4fa2-b91e-21f43b84f5b7")
-	)
 	(global_label "RS485_00_RO"
 		(shape input)
 		(at 35.56 62.23 180)
@@ -3230,7 +3252,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "031f47bc-a4f7-4698-b843-7462c8206fbd")
-		(property "Reference" "C2"
+		(property "Reference" "C19"
 			(at 173.99 40.6399 0)
 			(effects
 				(font
@@ -3469,7 +3491,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "124f8057-546a-4f92-8fb8-8f7593af7b9b")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR045"
 			(at 177.8 53.34 0)
 			(effects
 				(font
@@ -3702,7 +3724,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2988b4d3-541e-40de-b6d5-213ad4c8d793")
-		(property "Reference" "R1"
+		(property "Reference" "R21"
 			(at 87.63 65.405 0)
 			(effects
 				(font
@@ -3865,7 +3887,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a372203-1986-4970-a9fc-2f42c09a9112")
-		(property "Reference" "C2"
+		(property "Reference" "C15"
 			(at 41.91 40.6399 0)
 			(effects
 				(font
@@ -4993,7 +5015,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "666a40ec-c381-4a10-a261-ab2c181f11a6")
-		(property "Reference" "C2"
+		(property "Reference" "C16"
 			(at 46.99 129.5399 0)
 			(effects
 				(font
@@ -5468,7 +5490,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9885f9dd-f0a1-4520-b97b-bce06a10e73a")
-		(property "Reference" "R1"
+		(property "Reference" "R22"
 			(at 92.71 154.305 0)
 			(effects
 				(font
@@ -5557,7 +5579,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9dfec7d9-d1aa-4881-977c-ccfbe2b4dcea")
-		(property "Reference" "R1"
+		(property "Reference" "R30"
 			(at 219.71 65.405 0)
 			(effects
 				(font
@@ -5722,7 +5744,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a95de191-e4d7-4ffb-9e04-53aa85619785")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR038"
 			(at 53.34 88.9 0)
 			(effects
 				(font
@@ -5963,7 +5985,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b39255b0-c6dc-4856-aef8-c887d3f5ec37")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR036"
 			(at 50.8 142.24 0)
 			(effects
 				(font
@@ -6134,7 +6156,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bc65f93d-1311-458e-8595-9b3b4b5db729")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR040"
 			(at 58.42 177.8 0)
 			(effects
 				(font
@@ -6219,7 +6241,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bccc1da5-e7ae-4371-8cc7-e76ac2c18e59")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR047"
 			(at 185.42 88.9 0)
 			(effects
 				(font
@@ -6460,7 +6482,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c66272c5-3ba4-446c-b516-daa6a2701087")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR035"
 			(at 45.72 53.34 0)
 			(effects
 				(font
