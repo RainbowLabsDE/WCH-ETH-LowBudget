@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "e6b45a89-b65d-4908-8664-a5dc4ea78708")
+	(uuid "c709964a-cbf5-4ffb-8156-5c5ea291c237")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"
@@ -967,7 +967,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0d3b288d-e667-400d-93d5-ae5f0b0cf64d")
-		(property "Reference" "D35"
+		(property "Reference" "D71"
 			(at 146.05 69.8499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1053,7 +1053,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/47029e8d-8743-49c6-8d90-dd758e1a4848"
-					(reference "D35")
+					(reference "D71")
 					(unit 1)
 				)
 			)
@@ -1071,7 +1071,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1a6f3e67-f3ec-48e6-8f2c-2936e5be8e12")
-		(property "Reference" "J18"
+		(property "Reference" "J15"
 			(at 97.155 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1091,7 +1091,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-SM4-TB_1x02-1MP_P2.00mm_Vertical"
 			(at 96.52 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -1133,7 +1133,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/47029e8d-8743-49c6-8d90-dd758e1a4848"
-					(reference "J18")
+					(reference "J15")
 					(unit 1)
 				)
 			)
@@ -1151,7 +1151,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ba95576-850c-49c0-b685-8886707aaf23")
-		(property "Reference" "R137"
+		(property "Reference" "R144"
 			(at 111.76 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1213,7 +1213,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/47029e8d-8743-49c6-8d90-dd758e1a4848"
-					(reference "R137")
+					(reference "R144")
 					(unit 1)
 				)
 			)
@@ -1231,7 +1231,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3b31b753-1c5c-4933-99cd-92c772b50485")
-		(property "Reference" "R136"
+		(property "Reference" "R143"
 			(at 104.14 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1295,7 +1295,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/47029e8d-8743-49c6-8d90-dd758e1a4848"
-					(reference "R136")
+					(reference "R143")
 					(unit 1)
 				)
 			)
@@ -1313,7 +1313,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b33a2e8-f6fd-4c68-ad22-99069ac52b94")
-		(property "Reference" "R139"
+		(property "Reference" "R146"
 			(at 133.35 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1377,7 +1377,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/47029e8d-8743-49c6-8d90-dd758e1a4848"
-					(reference "R139")
+					(reference "R146")
 					(unit 1)
 				)
 			)
@@ -1395,7 +1395,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "98ab0148-beaf-4c07-a62f-103ee079004a")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR0259"
 			(at 101.6 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -1455,7 +1455,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/47029e8d-8743-49c6-8d90-dd758e1a4848"
-					(reference "#PWR077")
+					(reference "#PWR0259")
 					(unit 1)
 				)
 			)
@@ -1473,7 +1473,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b1819a9f-0b47-43f7-82ce-1b630153ab51")
-		(property "Reference" "D34"
+		(property "Reference" "D70"
 			(at 146.05 58.4199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1559,7 +1559,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/47029e8d-8743-49c6-8d90-dd758e1a4848"
-					(reference "D34")
+					(reference "D70")
 					(unit 1)
 				)
 			)
@@ -1577,7 +1577,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c0b94bb0-17bc-45be-92ac-9447636f91f0")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR0261"
 			(at 143.51 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -1637,7 +1637,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/47029e8d-8743-49c6-8d90-dd758e1a4848"
-					(reference "#PWR014")
+					(reference "#PWR0261")
 					(unit 1)
 				)
 			)
@@ -1655,7 +1655,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf36c6bd-392f-46d7-9b11-2e1fbd84d485")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR0262"
 			(at 143.51 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -1715,7 +1715,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/47029e8d-8743-49c6-8d90-dd758e1a4848"
-					(reference "#PWR017")
+					(reference "#PWR0262")
 					(unit 1)
 				)
 			)
@@ -1733,7 +1733,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d17f1053-280e-44fd-a89c-fba9c7496411")
-		(property "Reference" "R138"
+		(property "Reference" "R145"
 			(at 124.46 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1795,7 +1795,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/47029e8d-8743-49c6-8d90-dd758e1a4848"
-					(reference "R138")
+					(reference "R145")
 					(unit 1)
 				)
 			)
@@ -1813,7 +1813,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff4d0568-e20c-4f24-8a3b-84e7d1bb7f21")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR0260"
 			(at 130.81 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -1873,7 +1873,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/47029e8d-8743-49c6-8d90-dd758e1a4848"
-					(reference "#PWR076")
+					(reference "#PWR0260")
 					(unit 1)
 				)
 			)

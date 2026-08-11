@@ -793,7 +793,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35796971-d163-4a4e-b7c9-b5741bee2f18")
-		(property "Reference" "#PWR0144"
+		(property "Reference" "#PWR0120"
 			(at 168.91 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -853,7 +853,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/620c4e16-e21f-4dba-ab54-a02e8a63c8b4"
-					(reference "#PWR0144")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -871,7 +871,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4038cc2a-be09-458f-a24d-c31b5fc53508")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR0121"
 			(at 168.91 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -931,7 +931,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/620c4e16-e21f-4dba-ab54-a02e8a63c8b4"
-					(reference "#PWR09")
+					(reference "#PWR0121")
 					(unit 1)
 				)
 			)
@@ -949,7 +949,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4dec2a66-868e-4b18-bc7c-61350147a611")
-		(property "Reference" "J11"
+		(property "Reference" "J14"
 			(at 176.53 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -971,7 +971,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical"
 			(at 175.26 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -1019,7 +1019,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/620c4e16-e21f-4dba-ab54-a02e8a63c8b4"
-					(reference "J11")
+					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -1038,7 +1038,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bcc5d4c9-a838-4ec2-b75a-dbf7178bf3cc")
-		(property "Reference" "#PWR0156"
+		(property "Reference" "#PWR0122"
 			(at 168.91 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -1098,7 +1098,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/620c4e16-e21f-4dba-ab54-a02e8a63c8b4"
-					(reference "#PWR0156")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -1116,7 +1116,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dfc287de-8a18-434e-8ed0-57d5717d62a6")
-		(property "Reference" "J6"
+		(property "Reference" "J13"
 			(at 176.53 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1138,7 +1138,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical"
 			(at 175.26 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -1186,7 +1186,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/620c4e16-e21f-4dba-ab54-a02e8a63c8b4"
-					(reference "J6")
+					(reference "J13")
 					(unit 1)
 				)
 			)
@@ -1204,7 +1204,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e9367a82-581f-4ea1-8f2b-146d8fa185d5")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR0119"
 			(at 168.91 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -1264,7 +1264,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/620c4e16-e21f-4dba-ab54-a02e8a63c8b4"
-					(reference "#PWR07")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)

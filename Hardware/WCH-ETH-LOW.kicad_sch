@@ -389,7 +389,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1a5a30ba-bc40-444b-b026-6ba943a066ed")
-		(property "Reference" "#PWR0125"
+		(property "Reference" "#PWR01"
 			(at 138.43 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -450,7 +450,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47"
-					(reference "#PWR0125")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -755,7 +755,7 @@
 		)
 	)
 	(sheet
-		(at 100.33 25.4)
+		(at 161.29 25.4)
 		(size 34.29 26.67)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -771,7 +771,7 @@
 		)
 		(uuid "47029e8d-8743-49c6-8d90-dd758e1a4848")
 		(property "Sheetname" "Analog"
-			(at 100.33 24.6884 0)
+			(at 161.29 24.6884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -782,7 +782,7 @@
 			)
 		)
 		(property "Sheetfile" "Analog.kicad_sch"
-			(at 100.33 52.6546 0)
+			(at 161.29 52.6546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -888,52 +888,6 @@
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47"
 					(page "10")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 157.48 24.13)
-		(size 38.1 26.67)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "9e99658d-f2cc-4717-97ea-29f32a270a30")
-		(property "Sheetname" "SD Card"
-			(at 157.48 23.4184 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "SDCard.kicad_sch"
-			(at 157.48 51.3846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "WCH-ETH-LOW"
-				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47"
-					(page "43")
 				)
 			)
 		)

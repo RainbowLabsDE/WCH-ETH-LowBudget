@@ -1861,7 +1861,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08c3de81-a4f1-4d8a-b4a0-d35cc23d98de")
-		(property "Reference" "J14"
+		(property "Reference" "J6"
 			(at 149.225 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1947,7 +1947,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/38314b50-6ffd-4769-95dd-92542ef5a27d"
-					(reference "J14")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -1965,7 +1965,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1736230f-2284-45ff-a273-f92021f50129")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR075"
 			(at 39.37 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -2025,7 +2025,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/38314b50-6ffd-4769-95dd-92542ef5a27d"
-					(reference "#PWR020")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -2049,7 +2049,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9570d54-35bc-41f3-93b5-f31b1b1488c1")
-		(property "Reference" "J2"
+		(property "Reference" "J5"
 			(at 31.115 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2135,7 +2135,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/38314b50-6ffd-4769-95dd-92542ef5a27d"
-					(reference "J2")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -2159,7 +2159,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c338a555-33ec-44d5-8b3f-a59054ef6ee3")
-		(property "Reference" "#PWR0115"
+		(property "Reference" "#PWR078"
 			(at 160.02 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -2219,7 +2219,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/38314b50-6ffd-4769-95dd-92542ef5a27d"
-					(reference "#PWR0115")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -2237,7 +2237,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d61c8086-28ad-4a23-a889-d691e27e50c8")
-		(property "Reference" "#PWR097"
+		(property "Reference" "#PWR077"
 			(at 157.48 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2297,7 +2297,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/38314b50-6ffd-4769-95dd-92542ef5a27d"
-					(reference "#PWR097")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -2315,7 +2315,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da3f0221-9155-4bc1-8be0-6f48b118e269")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR076"
 			(at 41.91 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -2375,7 +2375,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/38314b50-6ffd-4769-95dd-92542ef5a27d"
-					(reference "#PWR051")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)

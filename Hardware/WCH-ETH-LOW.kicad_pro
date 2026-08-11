@@ -687,7 +687,7 @@
         "uuid": "e3fd7896-fc62-4854-ba60-80f2e6ce4e47"
       }
     ],
-    "used_designators": "L1,L4-10,D1-4,D6-18,D20-27,D30-84,#PWR1,#PWR3-4,#PWR7,#PWR9-10,#PWR13-14,#PWR17-18,#PWR33-50,#PWR52-77,#PWR79,#PWR97,#PWR100,#PWR115,#PWR128,#PWR131-132,#PWR136-251,C1,C3,C5-6,C15-20,C24-31,C42,C45-46,C48-83,J1,J4-6,J11-18,R1-3,R5-10,R14-17,R19-27,R29-46,R48-52,R55-57,R72-141,U1,U3-5,U7-18,Q3,Q5-6,Q10-12",
+    "used_designators": "L1-16,D1-89,#PWR1-281,C1-93,J1-20,R1-156,U1-20,Q1-6,Q10-12,IC1-2,TVS1-4,Y1,H1-3,RJ1,SW1-2",
     "variants": []
   },
   "sheets": [
@@ -828,10 +828,6 @@
       "OutN_2"
     ],
     [
-      "13256414-ec18-4190-a3cc-5d7fac20680f",
-      "OutN_3"
-    ],
-    [
       "8a88ec8d-6ae2-4e6e-ba0e-af777e39efe0",
       "OutP_1"
     ],
@@ -860,12 +856,12 @@
       "OutP_7"
     ],
     [
-      "9e99658d-f2cc-4717-97ea-29f32a270a30",
-      "SD Card"
-    ],
-    [
       "47029e8d-8743-49c6-8d90-dd758e1a4848",
       "Analog"
+    ],
+    [
+      "dc17ca96-b3d5-4d33-a0b9-28cc2b06617f",
+      "POE"
     ]
   ],
   "text_variables": {},

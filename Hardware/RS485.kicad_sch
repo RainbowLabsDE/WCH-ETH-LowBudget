@@ -875,6 +875,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction
+		(at 87.63 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b19cb0dc-c596-48ad-9252-029b2fe6f8fe")
+	)
+	(junction
+		(at 87.63 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "babb7c6f-d79e-4212-95b6-2d60dbfba924")
+	)
 	(wire
 		(pts
 			(xy 135.89 151.13) (xy 137.16 151.13)
@@ -894,6 +906,16 @@
 			(type default)
 		)
 		(uuid "0d1651a0-a837-4a3a-b04b-e8762746f445")
+	)
+	(wire
+		(pts
+			(xy 87.63 44.45) (xy 87.63 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "105f8c9f-e7ee-43e1-b492-463a1a6c93b5")
 	)
 	(wire
 		(pts
@@ -1057,7 +1079,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 48.26) (xy 90.17 48.26)
+			(xy 86.36 48.26) (xy 87.63 48.26)
 		)
 		(stroke
 			(width 0)
@@ -1097,6 +1119,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 44.45) (xy 87.63 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "688aa617-3b77-421f-8123-df7fc9a8645d")
+	)
+	(wire
+		(pts
 			(xy 135.89 115.57) (xy 127 115.57)
 		)
 		(stroke
@@ -1107,13 +1139,13 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 44.45) (xy 90.17 44.45)
+			(xy 87.63 116.84) (xy 90.17 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6d3d480d-4fe8-47e0-b7ae-6f4a1101acd4")
+		(uuid "6d90f122-d9d1-404d-9ee5-cf7b455b53dc")
 	)
 	(wire
 		(pts
@@ -1137,7 +1169,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 116.84) (xy 90.17 116.84)
+			(xy 86.36 116.84) (xy 87.63 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1154,6 +1186,16 @@
 			(type default)
 		)
 		(uuid "76d00aae-b104-42e9-97fb-3f1159218b45")
+	)
+	(wire
+		(pts
+			(xy 90.17 113.03) (xy 87.63 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ec01f4f-4512-4922-b629-7ebe9bb5dfa2")
 	)
 	(wire
 		(pts
@@ -1237,6 +1279,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 113.03) (xy 87.63 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d26c205-8f0d-41e0-8e09-798bf1334668")
+	)
+	(wire
+		(pts
 			(xy 87.63 152.4) (xy 90.17 152.4)
 		)
 		(stroke
@@ -1244,16 +1296,6 @@
 			(type default)
 		)
 		(uuid "a392ee5a-b18b-48a3-8324-bd6915003b50")
-	)
-	(wire
-		(pts
-			(xy 86.36 113.03) (xy 90.17 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9a7a5aa-a80f-48ec-b23f-18a135e73a70")
 	)
 	(wire
 		(pts
@@ -1367,6 +1409,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 48.26) (xy 90.17 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb3392bf-da79-4a06-b164-e40e53cacabf")
+	)
+	(wire
+		(pts
 			(xy 133.35 161.29) (xy 133.35 158.75)
 		)
 		(stroke
@@ -1375,9 +1427,9 @@
 		)
 		(uuid "fcf15375-28db-40f9-86fa-3192d449d9b1")
 	)
-	(global_label "Serial_2_DE"
+	(global_label "Serial_0_TX"
 		(shape bidirectional)
-		(at 86.36 113.03 180)
+		(at 87.63 152.4 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1385,9 +1437,9 @@
 			)
 			(justify right)
 		)
-		(uuid "2c868fbf-1824-465b-8c11-eefb856ef3f5")
+		(uuid "0073b42a-7fb2-4a0d-a4e5-2b8a6d85dc6c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 71.1965 113.03 0)
+			(at 72.7084 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1399,7 +1451,7 @@
 			)
 		)
 	)
-	(global_label "Serial_4_RX"
+	(global_label "Serial_2_RX"
 		(shape bidirectional)
 		(at 87.63 163.83 180)
 		(fields_autoplaced yes)
@@ -1409,7 +1461,7 @@
 			)
 			(justify right)
 		)
-		(uuid "35f3ea72-9474-46a9-9b49-6bf7952a191a")
+		(uuid "202c532c-2535-4594-9e26-ec94f3122006")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 72.406 163.83 0)
 			(hide yes)
@@ -1423,9 +1475,9 @@
 			)
 		)
 	)
-	(global_label "Serial_0_DE"
+	(global_label "Serial_0_RX"
 		(shape bidirectional)
-		(at 86.36 44.45 180)
+		(at 87.63 154.94 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1433,33 +1485,9 @@
 			)
 			(justify right)
 		)
-		(uuid "43717104-be39-4a35-9252-14251da41704")
+		(uuid "4837234a-7a36-44cf-a8ea-1427037f4272")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 71.1965 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "Serial_3_TX"
-		(shape bidirectional)
-		(at 87.63 152.4 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "49a88c21-4d4e-4988-a029-d5042d74b9fd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.7084 152.4 0)
+			(at 72.406 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1495,7 +1523,7 @@
 			)
 		)
 	)
-	(global_label "Serial_2_RE"
+	(global_label "Serial_2_EN"
 		(shape bidirectional)
 		(at 86.36 116.84 180)
 		(fields_autoplaced yes)
@@ -1507,7 +1535,7 @@
 		)
 		(uuid "51391478-9c4c-4d45-bfd8-a7345a0f99d9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 71.1965 116.84 0)
+			(at 71.136 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1591,7 +1619,7 @@
 			)
 		)
 	)
-	(global_label "Serial_4_TX"
+	(global_label "Serial_2_TX"
 		(shape bidirectional)
 		(at 87.63 161.29 180)
 		(fields_autoplaced yes)
@@ -1601,7 +1629,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ab89312c-9b66-4005-b3d7-873fa353bf64")
+		(uuid "ac247288-244c-4462-9af0-a924121b09e7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 72.7084 161.29 0)
 			(hide yes)
@@ -1615,7 +1643,7 @@
 			)
 		)
 	)
-	(global_label "Serial_0_RE"
+	(global_label "Serial_0_EN"
 		(shape bidirectional)
 		(at 86.36 48.26 180)
 		(fields_autoplaced yes)
@@ -1627,7 +1655,7 @@
 		)
 		(uuid "aca6e99b-71df-406a-a1ee-506ca865cfca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 71.1965 48.26 0)
+			(at 71.136 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1711,30 +1739,6 @@
 			)
 		)
 	)
-	(global_label "Serial_3_RX"
-		(shape bidirectional)
-		(at 87.63 154.94 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "eccbdf33-1bb7-497a-a69d-691e88202748")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.406 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "Serial_2_RX"
 		(shape bidirectional)
 		(at 86.36 120.65 180)
@@ -1771,7 +1775,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ea2c429-06e2-437e-9b9f-4069f078a641")
-		(property "Reference" "J5"
+		(property "Reference" "J11"
 			(at 142.24 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1793,7 +1797,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical"
 			(at 140.97 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -1841,7 +1845,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/6d7e0091-bc32-4cdf-975c-fee5b3ed0dac"
-					(reference "J5")
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -1860,7 +1864,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2ce36aef-0eec-4059-82e9-5163dde9c2ee")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR0104"
 			(at 134.62 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -1920,7 +1924,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/6d7e0091-bc32-4cdf-975c-fee5b3ed0dac"
-					(reference "#PWR043")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -1938,7 +1942,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53df007e-5ff9-4f23-b364-d38a4b1aad38")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR0103"
 			(at 134.62 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1998,7 +2002,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/6d7e0091-bc32-4cdf-975c-fee5b3ed0dac"
-					(reference "#PWR03")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -2038,7 +2042,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical"
 			(at 142.24 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -2111,7 +2115,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a9a9270-432f-4166-9337-c59759e4f77e")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR0102"
 			(at 134.62 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -2171,7 +2175,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/6d7e0091-bc32-4cdf-975c-fee5b3ed0dac"
-					(reference "#PWR041")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -2189,7 +2193,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d27fa3b-ccc0-43eb-8ad0-52959ab10207")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR0105"
 			(at 134.62 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -2249,7 +2253,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/6d7e0091-bc32-4cdf-975c-fee5b3ed0dac"
-					(reference "#PWR04")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -2267,7 +2271,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e3b76e0-fd2c-4f99-a8a0-1a00c8ca11d9")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR0101"
 			(at 134.62 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2327,7 +2331,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/6d7e0091-bc32-4cdf-975c-fee5b3ed0dac"
-					(reference "#PWR01")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -2345,7 +2349,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a08dc687-5a64-44fd-a1e3-574902cbc9d2")
-		(property "Reference" "J4"
+		(property "Reference" "J10"
 			(at 142.24 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2367,7 +2371,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical"
 			(at 140.97 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2415,7 +2419,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/6d7e0091-bc32-4cdf-975c-fee5b3ed0dac"
-					(reference "J4")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -2434,7 +2438,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b09ed972-aa0b-4e24-a545-cb6831a755d0")
-		(property "Reference" "#PWR0154"
+		(property "Reference" "#PWR0106"
 			(at 134.62 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -2494,7 +2498,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/6d7e0091-bc32-4cdf-975c-fee5b3ed0dac"
-					(reference "#PWR0154")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -2513,7 +2517,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e6d221ff-67fd-48a2-a00d-6535f5e55d99")
-		(property "Reference" "#PWR0157"
+		(property "Reference" "#PWR0108"
 			(at 135.89 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -2573,7 +2577,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/6d7e0091-bc32-4cdf-975c-fee5b3ed0dac"
-					(reference "#PWR0157")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -2591,7 +2595,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f5fb47e9-8a61-4af2-8252-f5819ae5aa33")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR0107"
 			(at 135.89 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -2651,7 +2655,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/6d7e0091-bc32-4cdf-975c-fee5b3ed0dac"
-					(reference "#PWR010")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -2669,7 +2673,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f72fd895-4036-4991-a5e1-678b1652218e")
-		(property "Reference" "J1"
+		(property "Reference" "J9"
 			(at 142.24 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2691,7 +2695,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical"
 			(at 140.97 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2739,7 +2743,7 @@
 		(instances
 			(project "WCH-ETH-LOW"
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/6d7e0091-bc32-4cdf-975c-fee5b3ed0dac"
-					(reference "J1")
+					(reference "J9")
 					(unit 1)
 				)
 			)

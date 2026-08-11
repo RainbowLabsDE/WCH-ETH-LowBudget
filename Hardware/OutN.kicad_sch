@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "598b63e3-bcd4-4da5-aeac-87fee925d84d")
+	(uuid "3c68a168-d2c2-4e93-b35f-fbe730cb0498")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Device:D_TVS"
@@ -1139,7 +1139,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "296ff4a4-e33e-4337-8df4-af83fc57fb45")
-		(property "Reference" "#PWR0206"
+		(property "Reference" "#PWR0198"
 			(at 140.97 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -1198,20 +1198,16 @@
 		)
 		(instances
 			(project "WCH-ETH-LOW"
-				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/13256414-ec18-4190-a3cc-5d7fac20680f"
-					(reference "#PWR0213")
-					(unit 1)
-				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f185ed2c-88ce-4ee1-a6a8-716f8a12f851"
-					(reference "#PWR0210")
-					(unit 1)
-				)
-				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f4c0217b-e8fe-4d5d-a89d-d8d4b0527890"
 					(reference "#PWR0206")
 					(unit 1)
 				)
+				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f4c0217b-e8fe-4d5d-a89d-d8d4b0527890"
+					(reference "#PWR0198")
+					(unit 1)
+				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/fe2f867e-9b40-4b82-b17f-56d2e3b2745c"
-					(reference "#PWR0207")
+					(reference "#PWR0202")
 					(unit 1)
 				)
 			)
@@ -1229,7 +1225,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "452bf136-141f-46b1-899f-fdbc5cb9a426")
-		(property "Reference" "D61"
+		(property "Reference" "D51"
 			(at 182.88 77.4699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1292,20 +1288,16 @@
 		)
 		(instances
 			(project "WCH-ETH-LOW"
-				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/13256414-ec18-4190-a3cc-5d7fac20680f"
-					(reference "D68")
-					(unit 1)
-				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f185ed2c-88ce-4ee1-a6a8-716f8a12f851"
-					(reference "D67")
+					(reference "D55")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f4c0217b-e8fe-4d5d-a89d-d8d4b0527890"
-					(reference "D61")
+					(reference "D51")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/fe2f867e-9b40-4b82-b17f-56d2e3b2745c"
-					(reference "D66")
+					(reference "D53")
 					(unit 1)
 				)
 			)
@@ -1323,7 +1315,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "521024ff-bd06-48b8-9d3c-6f1b3a784952")
-		(property "Reference" "R116"
+		(property "Reference" "R117"
 			(at 154.94 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1386,16 +1378,12 @@
 		)
 		(instances
 			(project "WCH-ETH-LOW"
-				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/13256414-ec18-4190-a3cc-5d7fac20680f"
-					(reference "R123")
-					(unit 1)
-				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f185ed2c-88ce-4ee1-a6a8-716f8a12f851"
 					(reference "R121")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f4c0217b-e8fe-4d5d-a89d-d8d4b0527890"
-					(reference "R116")
+					(reference "R117")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/fe2f867e-9b40-4b82-b17f-56d2e3b2745c"
@@ -1417,7 +1405,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f125289-d14f-4374-994a-cc3a9a5dc962")
-		(property "Reference" "R117"
+		(property "Reference" "R116"
 			(at 143.51 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1480,16 +1468,12 @@
 		)
 		(instances
 			(project "WCH-ETH-LOW"
-				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/13256414-ec18-4190-a3cc-5d7fac20680f"
-					(reference "R122")
-					(unit 1)
-				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f185ed2c-88ce-4ee1-a6a8-716f8a12f851"
 					(reference "R120")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f4c0217b-e8fe-4d5d-a89d-d8d4b0527890"
-					(reference "R117")
+					(reference "R116")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/fe2f867e-9b40-4b82-b17f-56d2e3b2745c"
@@ -1511,7 +1495,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "671c4f56-de26-4eca-8d88-911bad235860")
-		(property "Reference" "Q5"
+		(property "Reference" "Q2"
 			(at 166.37 80.645 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1586,20 +1570,16 @@
 		)
 		(instances
 			(project "WCH-ETH-LOW"
-				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/13256414-ec18-4190-a3cc-5d7fac20680f"
-					(reference "Q12")
-					(unit 1)
-				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f185ed2c-88ce-4ee1-a6a8-716f8a12f851"
-					(reference "Q11")
+					(reference "Q4")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f4c0217b-e8fe-4d5d-a89d-d8d4b0527890"
-					(reference "Q5")
+					(reference "Q2")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/fe2f867e-9b40-4b82-b17f-56d2e3b2745c"
-					(reference "Q10")
+					(reference "Q3")
 					(unit 1)
 				)
 			)
@@ -1617,7 +1597,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "78a2806a-c665-4ee0-8709-27b016d68fac")
-		(property "Reference" "#PWR0205"
+		(property "Reference" "#PWR0200"
 			(at 162.56 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -1676,20 +1656,16 @@
 		)
 		(instances
 			(project "WCH-ETH-LOW"
-				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/13256414-ec18-4190-a3cc-5d7fac20680f"
-					(reference "#PWR0215")
-					(unit 1)
-				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f185ed2c-88ce-4ee1-a6a8-716f8a12f851"
-					(reference "#PWR0212")
+					(reference "#PWR0208")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f4c0217b-e8fe-4d5d-a89d-d8d4b0527890"
-					(reference "#PWR0205")
+					(reference "#PWR0200")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/fe2f867e-9b40-4b82-b17f-56d2e3b2745c"
-					(reference "#PWR0209")
+					(reference "#PWR0204")
 					(unit 1)
 				)
 			)
@@ -1707,7 +1683,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c8c4e09d-bf6d-4e3b-8f50-6cee3b69e17a")
-		(property "Reference" "#PWR0204"
+		(property "Reference" "#PWR0199"
 			(at 152.4 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1766,20 +1742,16 @@
 		)
 		(instances
 			(project "WCH-ETH-LOW"
-				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/13256414-ec18-4190-a3cc-5d7fac20680f"
-					(reference "#PWR0214")
-					(unit 1)
-				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f185ed2c-88ce-4ee1-a6a8-716f8a12f851"
-					(reference "#PWR0211")
+					(reference "#PWR0207")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f4c0217b-e8fe-4d5d-a89d-d8d4b0527890"
-					(reference "#PWR0204")
+					(reference "#PWR0199")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/fe2f867e-9b40-4b82-b17f-56d2e3b2745c"
-					(reference "#PWR0208")
+					(reference "#PWR0203")
 					(unit 1)
 				)
 			)
@@ -1797,7 +1769,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dbda46a1-d704-473f-97b6-12d089cf756e")
-		(property "Reference" "D62"
+		(property "Reference" "D50"
 			(at 144.78 96.8374 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1819,7 +1791,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
 			(at 140.97 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1871,20 +1843,16 @@
 		)
 		(instances
 			(project "WCH-ETH-LOW"
-				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/13256414-ec18-4190-a3cc-5d7fac20680f"
-					(reference "D65")
-					(unit 1)
-				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f185ed2c-88ce-4ee1-a6a8-716f8a12f851"
-					(reference "D64")
+					(reference "D54")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f4c0217b-e8fe-4d5d-a89d-d8d4b0527890"
-					(reference "D62")
+					(reference "D50")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/fe2f867e-9b40-4b82-b17f-56d2e3b2745c"
-					(reference "D63")
+					(reference "D52")
 					(unit 1)
 				)
 			)
@@ -1902,7 +1870,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe61a8d4-da35-4610-951c-bab2177ed83c")
-		(property "Reference" "#PWR0202"
+		(property "Reference" "#PWR0201"
 			(at 180.34 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -1961,20 +1929,16 @@
 		)
 		(instances
 			(project "WCH-ETH-LOW"
-				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/13256414-ec18-4190-a3cc-5d7fac20680f"
-					(reference "#PWR0217")
-					(unit 1)
-				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f185ed2c-88ce-4ee1-a6a8-716f8a12f851"
-					(reference "#PWR0216")
+					(reference "#PWR0209")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/f4c0217b-e8fe-4d5d-a89d-d8d4b0527890"
-					(reference "#PWR0202")
+					(reference "#PWR0201")
 					(unit 1)
 				)
 				(path "/e3fd7896-fc62-4854-ba60-80f2e6ce4e47/c903cc4c-2e06-4565-b8b8-6186b379ea49/fe2f867e-9b40-4b82-b17f-56d2e3b2745c"
-					(reference "#PWR0203")
+					(reference "#PWR0205")
 					(unit 1)
 				)
 			)

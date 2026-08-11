@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "a55040ca-939e-48cf-b49c-0e4f814633f9")
+	(uuid "32a80bd0-46ad-4c4c-8038-abcf4500e31b")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:Micro_SD_Card_Det1"
